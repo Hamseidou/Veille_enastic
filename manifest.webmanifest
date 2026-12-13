@@ -28,5 +28,32 @@
    "type": "image/png",
    "purpose": "maskable"
   }
+ ],
+ "orientation": "any",
+ "categories": [
+  "education"
+ ],
+ "screenshots": [
+  {
+   "src": "capture-accueil.png",
+   "sizes": "1080x1920",
+   "type": "image/png",
+   "form_factor": "narrow",
+   "label": "Accueil et connexion"
+  },
+  {
+   "src": "capture-reglement.png",
+   "sizes": "1080x1920",
+   "type": "image/png",
+   "form_factor": "narrow",
+   "label": "Règlement intérieur"
+  },
+  {
+   "src": "capture-ordinateur.png",
+   "sizes": "1280x720",
+   "type": "image/png",
+   "form_factor": "wide",
+   "label": "Version ordinateur"
+  }
  ]
 }
